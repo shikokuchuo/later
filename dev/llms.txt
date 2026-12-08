@@ -58,8 +58,7 @@ later::later_fd(\(x) print(x), c(21L, 22L), timeout = 1)
 
 This is useful in particular for asynchronous I/O, allowing reads to be
 made from TCP sockets as soon as data becomes available. Functions such
-as
-[`curl::multi_fdset()`](https://jeroen.r-universe.dev/curl/reference/multi.html)
+as [`curl::multi_fdset()`](https://rdrr.io/pkg/curl/man/multi.html)
 return the relevant file descriptors to be monitored.
 
 ## Usage from C++
@@ -148,7 +147,7 @@ can, however, perform such operations in the constructor (assuming you
 perform construction only from the main R thread) and `complete` method.
 Pass values between the constructor and methods using fields.
 
-``` rcpp
+``` cpp
 #include <Rcpp.h>
 #include <later_api.h>
 
